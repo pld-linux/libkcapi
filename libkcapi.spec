@@ -8,20 +8,18 @@
 Summary:	Linux Kernel Crypto API User Space Interface Library
 Summary(pl.UTF-8):	Biblioteka interfejsu przestrzeni użytownika do API kryptograficznego jądra Linuksa
 Name:		libkcapi
-Version:	1.5.0
+Version:	1.5.1
 Release:	1
 License:	BSD or GPL v2
 Group:		Libraries
-#Source0Download: https://www.chronox.de/libkcapi.html
-Source0:	https://www.chronox.de/libkcapi/%{name}-%{version}.tar.xz
-# Source0-md5:	a509d17e097117b93af2eb1c294f4c11
+#Source0Download: https://github.com/smuellerDD/libkcapi/releases
+Source0:	https://github.com/smuellerDD/libkcapi/archive/v%{version}/%{name}-%{version}.tar.gz
+# Source0-md5:	f8ac098f2b4196b2f33d1a67244438c5
 URL:		https://www.chronox.de/libkcapi.html
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake
 BuildRequires:	libtool >= 2:2
-BuildRequires:	tar >= 1:1.22
 BuildRequires:	xmlto
-BuildRequires:	xz
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
